@@ -40,7 +40,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/MatheusGustav/mister">mister</a></h3>
+<h3><a href="https://github.com/matheus-bash/mister">mister</a></h3>
 <img src="https://img.shields.io/badge/Go-000000?style=flat-square" alt="Go" /> <img src="https://img.shields.io/badge/IA-000000?style=flat-square" alt="IA" /> <img src="https://img.shields.io/badge/em%20desenvolvimento-000000?style=flat-square" alt="em desenvolvimento" />
 <p><em>Orquestrador de agentes de IA no terminal. Foco em otimização: agentes trabalhando juntos sem desperdiçar máquina nem contexto.</em></p>
 <ul>
@@ -52,7 +52,7 @@
 </ul>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/MatheusGustav/colibri">colibri</a></h3>
+<h3><a href="https://github.com/matheus-bash/colibri">colibri</a></h3>
 <img src="https://img.shields.io/badge/C-000000?style=flat-square" alt="C" /> <img src="https://img.shields.io/badge/fork-000000?style=flat-square" alt="fork" />
 <p><em>Qwen3.6-35B-A3B rodando num notebook de 12 GB, sem placa de vídeo.</em></p>
 <ul>
@@ -64,7 +64,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/MatheusGustav/ekodide">ekodide</a></h3>
+<h3><a href="https://github.com/matheus-bash/ekodide">ekodide</a></h3>
 <img src="https://img.shields.io/badge/Python-000000?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-000000?style=flat-square" alt="Kotlin" />
 <p><em>Transferência de arquivos pela rede local, cifrada e autenticada.</em></p>
 <ul>
@@ -75,7 +75,7 @@
 </ul>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/MatheusGustav/webhook-pagamentos">webhook-pagamentos</a></h3>
+<h3><a href="https://github.com/matheus-bash/webhook-pagamentos">webhook-pagamentos</a></h3>
 <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/Deno-000000?style=flat-square" alt="Deno" /> <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square" alt="Supabase" />
 <p><em>Cria a cobrança e confirma o pagamento com segurança: InfinitePay e Mercado Pago.</em></p>
 <ul>
@@ -149,15 +149,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=MatheusGustav&locale=pt_br&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=DDDDDD&dates=888888&stroke=888888" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MatheusGustav&locale=pt_br&hide_border=true&background=00000000&ring=000000&fire=000000&currStreakNum=000000&sideNums=000000&currStreakLabel=000000&sideLabels=333333&dates=888888&stroke=888888" alt="Sequência de contribuições" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=matheus-bash&locale=pt_br&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=DDDDDD&dates=888888&stroke=888888" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=matheus-bash&locale=pt_br&hide_border=true&background=00000000&ring=000000&fire=000000&currStreakNum=000000&sideNums=000000&currStreakLabel=000000&sideLabels=333333&dates=888888&stroke=888888" alt="Sequência de contribuições" />
 </picture>
 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusGustav/MatheusGustav/output/pacman-contribution-graph-dark.svg" />
-  <img src="https://raw.githubusercontent.com/MatheusGustav/MatheusGustav/output/pacman-contribution-graph.svg" alt="Pac-Man comendo as contribuições" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheus-bash/matheus-bash/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/matheus-bash/matheus-bash/output/pacman-contribution-graph.svg" alt="Pac-Man comendo as contribuições" />
 </picture>
 
 </div>
